@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "easy-fields",
+  "displayName": "Easy Fields",
+  "version": "1.2.9",
+  "description": "Build WordPress blocks and whole websites with Easy Fields. People change every text, picture and link later in the editor, without AI or code.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Build a website for my coffee bar with Easy Fields. Dark, warm, big photos, bold headlines. Show me your plan first.",
+    "Make a team section with Easy Fields: photo, name, role and a link for each person.",
+    "Add an image and a link to my existing block. Do not rebuild it, and keep what is in my posts."
+  ],
+  "author": {
+    "name": "UnleashWP",
+    "url": "https://www.unleash-wp.com"
+  },
+  "homepage": "https://www.unleash-wp.com/en/plugins/easy-fields/",
+  "repository": "https://github.com/unleash-wp/easy-fields-antigravity",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress",
+    "gutenberg",
+    "blocks",
+    "fields",
+    "website"
+  ]
+}
